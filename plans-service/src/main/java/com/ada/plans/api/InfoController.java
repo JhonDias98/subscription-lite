@@ -1,4 +1,4 @@
-package com.acme.billing.api;
+package com.ada.plans.api;
 
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.RestController;
@@ -9,7 +9,7 @@ public class InfoController {
     @GetMapping("/api/info")
     public Map<String, String> info() {
         return Map.of(
-            "service", "billing-service",
+            "service", "plans-service",
             "status", "OK"
         );
     }

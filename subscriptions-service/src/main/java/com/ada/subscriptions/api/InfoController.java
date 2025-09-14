@@ -1,4 +1,4 @@
-package com.acme.subscriptions.api;
+package com.ada.subscriptions.api;
 
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.RestController;

@@ -1,11 +1,11 @@
-package com.acme.billing;
+package com.ada.plans;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 
 @SpringBootApplication
-public class BillingServiceApplication {
+public class PlansServiceApplication {
     public static void main(String[] args) {
-        SpringApplication.run(BillingServiceApplication.class, args);
+        SpringApplication.run(PlansServiceApplication.class, args);
     }
 }
